@@ -1,19 +1,21 @@
-# [MUSIC_TITLE_HERE] | (Holloway) Chew, Kean Ho's Soundtracks
+# Grip The Line | (Holloway) Chew, Kean Ho's Soundtracks
 
 [![chewkeanho-soundtracks](/Pictures/video-thumbnail.jpg)](#)
 
-[MARKETING DESCRIPTION HERE]
+Well, after the big dramas and sort, here is a new vendor up for the challenge.
+The good news is that this vendor provides STEM formats which is very useful
+for sample harvesting. The bad news: a bunch of new workflows. Here, I am
+trying to grip the technology making sure it works as expected.
+
 
 ```
-#electronicmusic #soundtrack
+#rockmusic #soundtrack #guitar #drums #bass
 
-DO a $(stat TO/FILE) and then remove unnecessary filesystem info HERE
-
-On Published Date: YYYY-MM-DD
-On YouTube since : YYYY-MM-DD
+On Published Date: 2025-12-20
+On YouTube since : 2025-12-19
 ```
 
-[YouTube](#)
+[YouTube](https://www.youtube.com/watch?v=2Zu85MbyJYU)
 
 
 
@@ -29,6 +31,9 @@ On YouTube since : YYYY-MM-DD
 * [Agreed (Holloway) Chew, Kean Ho's Upscaler License](.internals/terms-of-services/Upscaler_LICENSE.txt)
 * [Agreed Perchance.org Terms of Service](.internals/terms-of-services/PerchanceORG_Terms-of-Service.pdf)
 * [Agreed Perchance.org Privacy Policy](.internals/privacy-policy/PerchanceORG-Privacy-Policy.pdf)
+* [Agreed SonautoAI Terms of Service](.internals/terms-of-services/SonautoAI-Terms-of-Service.pdf)
+* [Agreed SonautoAI Privacy Policy](.internals/privacy-policy/SonautoAI-Privacy-Policy.pdf)
+* [Agreed Tenacity License](.internals/terms-of-services/Tenacity_LICENSE.txt)
 * [Agreed OBS License](.internals/terms-of-services/OBS_LICENSE.txt)
 * [Agreed OBS Waveform License](.internals/terms-of-services/OBS_Waveform_LICENSE.txt)
 
@@ -45,14 +50,14 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title: [MUSIC_TITLE_HERE]
-Creators: (Holloway) Chew, Kean Ho
+Title: Grip The Line
+Creators: (Holloway) Chew, Kean Ho + SONAUTO
 Contact: hello@chewkeanho.com
-SKU: chewkeanho-soundtracks-[SKU_HERE]
+SKU: chewkeanho-soundtracks-grip-the-line
 License: (Holloway) Chew, Kean Ho's Proprietary License (https://doi.org/10.5281/zenodo.13767361)
-Made On: [PUBLISHED_DATE]
-Made From: [WHERE]
-Procure: [MUSIC_URL_HERE]
+Made On: 2025-12-19
+Made From: https://sonauto.ai/
+Procure: https://github.com/chewkeanho/soundtracks-grip-the-line
 --------------------------------------------------------------------------------
 ```
 

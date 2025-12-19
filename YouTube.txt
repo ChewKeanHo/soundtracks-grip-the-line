@@ -1,31 +1,31 @@
 TITLE
-🎧 | [MUSIC TITLE HERE]
+🎧 | Grip The Line
 
 
 
 
 DESCRIPTION
-[DESCRIPTION HERE THAT CAN BE POSTED ON SOCIAL MEDIA]
+Well, after the big dramas and sort, here is a new vendor up for the challenge. The good news is that this vendor provides STEM formats which is very useful for sample harvesting. The bad news: a bunch of new workflows. Here, I am trying to grip the technology making sure it works as expected.
 
-#electronicmusic #soundtrack
+#rockmusic #soundtrack #guitar #drums #bass
 
 
 § COLLECTIONS
 ━━━━━━━━━━━━
-Album Playlist: https://youtube.com/playlist?list=[ALBUM_LIST_HERE]
-Genre Playlist: https://youtube.com/playlist?list=[ALBUM_LIST_HERE]
+Album Playlist: https://youtube.com/playlist?list=PLRci7HJoTcAjWJSFeEY6q8et3vlwS_P2_
+Genre Playlist: https://youtube.com/playlist?list=PLRci7HJoTcAgTco9MVOfF1aalIoFlG7a6
 
 
 § METADATA
 ━━━━━━━━━━
-Title: [MUSIC_TITLE_HERE]
-Creators: (Holloway) Chew, Kean Ho
-Contact: hello@hollowaykeanho.com
-SKU: chewkeanho-soundtracks-[SKU_HERE]
+Title: Grip The Line
+Creators: (Holloway) Chew, Kean Ho + SONAUTO
+Contact: hello@chewkeanho.com
+SKU: chewkeanho-soundtracks-grip-the-line
 License: (Holloway) Chew, Kean Ho's Proprietary License (https://doi.org/10.5281/zenodo.13767361)
-Made On: [PUBLISHED_DATE]
-Made From: [WHERE]
-Procure: [MUSIC_URL_HERE]
+Made On: 2025-12-19
+Made From: https://sonauto.ai/
+Procure: https://github.com/chewkeanho/soundtracks-grip-the-line
 
 
 § FAQ
@@ -36,7 +36,7 @@ Procure: [MUSIC_URL_HERE]
 
 As of year 2025, the copyright for A.I output content is very murky in both East and West nations.
 
-I deployed Udio as the "Cyborg Approach" which means I'm still in full control and the A.I. is only augmenting my natural capabilities.
+I deployed A.I. as the "Cyborg Approach" which means I'm still in full control while the A.I. is only augmenting my natural capabilities.
 
 You can use YouTube audio remixing or include it into your YouTube playlist. If there's any problem, don't hesitate to ping me over the community posts!
 
@@ -44,7 +44,7 @@ You can use YouTube audio remixing or include it into your YouTube playlist. If 
 ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 **NOT YET**
 
-Not until I figure out how deal with "after-the-fact" guarantees or legal workarounds with Udio. Pre-mature licensing can backfire easily.
+Not until I figure out how deal with "after-the-fact" guarantees or legal workarounds with the A.I. vendor. Pre-mature licensing can backfire easily.
 
 That's the only reason I locked my musics under my proprietary license for now.
 
@@ -68,4 +68,4 @@ I just see A.I. is the next step forward and I want it to augment me; not resist
 
 
 TAGS
-electronicmusic, soundtrack
+rockmusic, soundtrack, guitar, drums, bass, instrumental
